@@ -1,0 +1,2 @@
+source,native,name,p_value,significant,description,term_size,query_size,intersection_size,effective_domain_size,precision,recall,query,parents
+GO:BP,GO:0031401,positive regulation of protein modification process,0.03570227827948267,True,"""Any process that activates or increases the frequency, rate or extent of the covalent alteration of one or more amino acid residues within a protein."" [GOC:mah, GOC:tb]",637,13,5,21026,0.38461538461538464,0.007849293563579277,query_1,"['GO:0031399', 'GO:0036211', 'GO:0051247']"
