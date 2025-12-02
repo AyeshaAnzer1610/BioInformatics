@@ -1,0 +1,2 @@
+source,native,name,p_value,significant,description,term_size,query_size,intersection_size,effective_domain_size,precision,recall,query,parents
+GO:BP,GO:0031651,negative regulation of heat generation,0.04954183709064466,True,"""Any process that stops, prevents, or reduces the rate or extent of heat generation."" [GOC:dph, GOC:mah, GOC:tb]",1,2,1,21026,0.5,1.0,query_1,"['GO:0031649', 'GO:0031650', 'GO:0051241']"
